@@ -7,3 +7,5 @@ NOw in the command prompt install heroku and login heroku then after know git --
 Change the webservices api relating to project.
 On the terminal which is present in webstorms run the same things which is done in command prompt.
 The output looks like this.
+The page looks before uploading like this
+
