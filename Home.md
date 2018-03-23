@@ -8,4 +8,5 @@ Change the webservices api relating to project.
 On the terminal which is present in webstorms run the same things which is done in command prompt.
 The output looks like this.
 The page looks before uploading like this
+![](https://github.com/Madhukar1268/icp-10/blob/master/documentation/icp10-1.PNG)
 
